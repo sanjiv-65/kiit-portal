@@ -1,0 +1,190 @@
+{
+  "brand_identity": {
+    "name": "KIIT Student Portal",
+    "core_values": ["Academic Excellence", "Student-Centric", "Modern", "Sustainable Growth"],
+    "emotional_tone": "Energetic, Trustworthy, Focused, Community-Driven",
+    "design_archetype": "Organic & Earthy (with Electric Accents)",
+    "theme_strategy": "Dual-Mode: 'Day Campus' (Light/Airy) & 'Night Study' (Deep OLED/Neon)"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl font-bold tracking-tight leading-none",
+      "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold tracking-normal",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+    },
+    "usage_rules": [
+      "Use Outfit for all headings (h1-h3).",
+      "Use Manrope for all body text, inputs, and buttons.",
+      "Use JetBrains Mono for code snippets, student IDs, and technical data.",
+      "Headings must have tight tracking (-0.02em).",
+      "Captions must be uppercase with wide tracking (0.05em)."
+    ]
+  },
+  "colors": {
+    "primary": {
+      "brand": "#1FC166",
+      "brand_hover": "#169C50",
+      "brand_light": "#E8F5E9",
+      "brand_dark": "#0D522B"
+    },
+    "neutrals": {
+      "light_bg": "#FAFAF9",
+      "dark_bg": "#09090B",
+      "surface_light": "#FFFFFF",
+      "surface_dark": "#18181B",
+      "border_light": "#E4E4E7",
+      "border_dark": "#27272A"
+    },
+    "accents": {
+      "premium_gold": "#FFD700",
+      "alert_red": "#EF4444",
+      "info_blue": "#3B82F6",
+      "success_green": "#1FC166"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 50%, rgba(31, 193, 102, 0.15) 0%, transparent 70%)",
+      "premium_shimmer": "linear-gradient(45deg, #FFD700 0%, #FDB931 50%, #FFD700 100%)"
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "kiit-green": {
+          "DEFAULT": "#1FC166",
+          "50": "#E8F5E9",
+          "100": "#C8E6C9",
+          "200": "#A5D6A7",
+          "300": "#81C784",
+          "400": "#66BB6A",
+          "500": "#1FC166",
+          "600": "#43A047",
+          "700": "#388E3C",
+          "800": "#2E7D32",
+          "900": "#1B5E20"
+        }
+      }
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "rounded-xl",
+      "button": "rounded-full",
+      "card": "rounded-2xl"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "hover": "0 10px 25px -5px rgba(31, 193, 102, 0.15)",
+      "glow": "0 0 20px rgba(31, 193, 102, 0.3)"
+    },
+    "glassmorphism": {
+      "default": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20 dark:border-white/10",
+      "heavy": "bg-white/90 dark:bg-black/80 backdrop-blur-2xl border border-white/20"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout_strategies": {
+    "dashboard_grid": {
+      "type": "Bento Grid",
+      "classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+      "rules": [
+        "Hero widget (Welcome/Stats) spans col-span-2 row-span-2",
+        "Quick Actions span col-span-1",
+        "Feed/Notices span col-span-1 row-span-2"
+      ]
+    },
+    "content_list": {
+      "type": "Clean Stack",
+      "classes": "flex flex-col gap-3",
+      "rules": [
+        "Use generous padding (p-4 or p-6) for list items",
+        "Separate items with subtle borders or spacing, not heavy cards"
+      ]
+    },
+    "marketing_hero": {
+      "type": "Asymmetric Split",
+      "classes": "grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[80vh]",
+      "rules": [
+        "Text content spans 7 cols",
+        "Visual/3D element spans 5 cols",
+        "Use large negative space"
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-kiit-green-500 hover:bg-kiit-green-600 text-white rounded-full px-8 py-3 font-semibold transition-all hover:shadow-glow hover:-translate-y-0.5",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-6 py-3 font-medium",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-full px-4 py-2"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground rounded-2xl border border-border/50 shadow-soft hover:shadow-hover transition-all duration-300",
+      "glass": "bg-white/50 dark:bg-black/50 backdrop-blur-md border border-white/10 rounded-2xl"
+    },
+    "inputs": {
+      "default": "bg-background border-input focus:border-kiit-green-500 focus:ring-kiit-green-500/20 rounded-lg"
+    },
+    "badges": {
+      "premium": "bg-gradient-to-r from-yellow-400 to-yellow-600 text-white font-bold px-3 py-1 rounded-full text-xs uppercase tracking-wider shadow-sm",
+      "new": "bg-kiit-green-100 text-kiit-green-800 dark:bg-kiit-green-900/30 dark:text-kiit-green-400 px-2 py-0.5 rounded-md text-xs font-medium"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-300 ease-out",
+      "slow": "transition-all duration-700 ease-in-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 fade-in duration-500",
+      "scale_in": "animate-in zoom-in-95 fade-in duration-300"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "campus_hero": "https://images.unsplash.com/photo-1763615834709-cd4b196980db?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "students_studying": "https://images.pexels.com/photos/159775/library-la-trobe-study-students-159775.jpeg",
+      "faculty_placeholder": "https://images.unsplash.com/photo-1615177393114-bd2917a4f74a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "login_bg": "https://images.unsplash.com/photo-1763098843764-ef3698038adc?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": "Use Lucide React icons. Prefer rounded variants where available."
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure 4.5:1 contrast ratio for normal text.",
+      "Use focus-visible rings for keyboard navigation.",
+      "All images must have alt text.",
+      "Interactive elements must have aria-labels if no text is present."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Implement the 'Green Mode' as the primary brand identity but ensure Dark Mode is fully supported.",
+    "Use the 'Bento Grid' layout for the main dashboard (Home).",
+    "For the 'PYQs' section, implement a 'Blur Overlay' effect for non-premium users trying to access locked content.",
+    "The 'Login' page should be split 50/50: Left side form, Right side immersive campus image with a green overlay.",
+    "Use 'Sonner' for all toast notifications.",
+    "Ensure the 'Helpdesk' section feels 'Live' by using a pulsing green dot indicator.",
+    "Faculty cards should use the 'Glassmorphism' style to stand out."
+  ],
+  "universal_guidelines": [
+    "Do not use generic gradients. Use the defined 'hero_glow' or 'premium_shimmer'.",
+    "Avoid 'Inter' for headings. Use 'Outfit'.",
+    "Add 'data-testid' to all interactive elements.",
+    "Use 'p-6' or 'p-8' for card padding to create breathing room.",
+    "Never use pure black (#000000). Use #09090B or similar."
+  ]
+}
